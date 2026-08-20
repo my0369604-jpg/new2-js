@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- link bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- style css  -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    
+    <div class="m-3">
+        
+        <h3 class="ml-5">My First JavaScript</h3>
+        <button class="ml-4" onclick="document.getElementById('date').innerHTML=Date()">Click date</button>
+        <h5 id="date"> </h5>
+        
+        
+        <button onclick="document.getElementById('myImg').src='img/pic_bulbon.gif'">Turn on the light</button>
+        
+        <img src="img/pic_bulboff.gif" alt="error" id="myImg">
+        
+        <button onclick="document.getElementById('myImg').src='img/pic_bulboff.gif'">Turn off the light</button>
+
+</div>
+
+<div class="container">
+    <div class="row">
+<div class="col-md-10 m-auto">
+
+    <h4 class="mt-5 mb-4 text-center"> Convert Dollar To Egypttion Pound </h4>
+    <form action="index.html"  onsubmit=" return getdate()">
+        
+        <input type="text" id="doller" name="dollar" placeholder="Enter Your Dollar" class="form-control">
+        <input type="submit" value="Convert" class="btn btn-success mt-4 btn-block  text-center ">
+        
+    </form>
+    <h5 class="mt-2" id="result"></h5>
+
+</div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- script jquery -->
+<script src="js/jquery.slim.min.js"></script>
+<!-- script popper -->
+<script src="js/popper.min.js"></script>
+<!-- script bootstrap -->
+<script src="js/bootstrap.min.js"></script>
+<!-- script jquery -->
+<script src="js/main.js"></script>
+</body>
+</html>
